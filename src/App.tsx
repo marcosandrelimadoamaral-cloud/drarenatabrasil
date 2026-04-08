@@ -6,7 +6,7 @@
 import React, { useState } from 'react';
 import { ShieldCheck, Heart, Star, Coffee, MessageCircle, Calendar, Stethoscope, Instagram, Facebook, X, CheckCircle2 } from 'lucide-react';
 
-const WHATSAPP_LINK = "https://api.whatsapp.com/send/?phone=5522992731773&text=Ol%C3%A1%2C+Dra.+Renata%21+Gostaria+de+agendar+minha+primeira+consulta+gratuita.&type=phone_number&app_absent=0";
+const WHATSAPP_LINK = "https://api.whatsapp.com/send/?phone=5522992184000&text=Ol%C3%A1%2C+Dra.+Renata%21+Vim+pelo+seu+site+e+gostaria+de+agendar+minha+primeira+consulta+gratuita.&type=phone_number&app_absent=0";
 
 function TikTokIcon({ className }: { className?: string }) {
   return (
@@ -120,7 +120,7 @@ export default function App() {
 
         <div className="grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-6">
           {/* Before/After pairs */}
-          <BeforeAfterCard before="https://i.imgur.com/sZsNUlb.jpeg" after="https://i.imgur.com/sZsNUlb.jpeg" onClick={setLightboxImage} />
+          <BeforeAfterCard before="https://i.imgur.com/sZsNUlb.jpeg" after="https://i.imgur.com/zpQW8sI.jpeg" onClick={setLightboxImage} />
           <BeforeAfterCard before="https://i.imgur.com/npi2aUj.jpeg" after="https://i.imgur.com/lffXTsI.jpeg" onClick={setLightboxImage} />
           <BeforeAfterCard before="https://i.imgur.com/IyEYoTo.jpeg" after="https://i.imgur.com/0mq87LN.jpeg" onClick={setLightboxImage} />
           <BeforeAfterCard before="https://i.imgur.com/gUa7vQC.jpeg" after="https://i.imgur.com/rmGvNYD.jpeg" onClick={setLightboxImage} />
@@ -242,7 +242,7 @@ export default function App() {
           <p className="mb-8 text-lg">Cirurgiã-Dentista • Endodontia</p>
           
           <div className="flex justify-center gap-8 mb-12">
-            <a href="https://www.instagram.com/draleticiacaruzo/" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-white transition-colors p-2">
+            <a href="https://www.instagram.com/renatabrasildentista/" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-white transition-colors p-2">
               <Instagram size={28} />
             </a>
             <a href="https://www.tiktok.com/@renata.brasil.den" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-white transition-colors p-2">
